@@ -1,5 +1,5 @@
 <!-- Banner animado -->
-[![Banner](./assets/banner.gif)](https://github.com/gustavosouzza)
+[![Banner](./assets/banner2.gif)](https://github.com/gustavosouzza)
 
 <h1 align="center">Olá 👋, eu sou o Gustavo Souza</h1>
 <h3 align="center">Desenvolvedor Full Stack apaixonado por tecnologia, do Brasil 🇧🇷</h3>
